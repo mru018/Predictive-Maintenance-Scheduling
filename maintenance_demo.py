@@ -84,6 +84,7 @@ optimal = min(candidates, key=expected_cost)
 
 
 # Comparative analysis
+print("Hypothetical demonstration")
 for label, selected in [
     ("Reactive", reactive),
     ("Risk-first", risk_first()),
