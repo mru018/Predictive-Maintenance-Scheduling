@@ -29,7 +29,7 @@ Does improving failure prediction accuracy necessarily lead to better operationa
 
 ## Research Status
 
-In development. Computational experiments and reproducible Python implementations will be added as the research progresses.
+This project is an early proof of concept. The repository includes a runnable demo that uses a simplified example to compare maintenance scheduling strategies under uncertainty. The preliminary results illustrate how the workflow connects equipment degradation and failure predictions to scheduling decisions under resource constraints.
 
 ## Author
 
