@@ -1,4 +1,5 @@
 # Initial Computational Results
+**Note:** Hypothetical demonstration using synthetic data; results are illustrative and do not represent validated real-world performance.
 
 ## Experiment 01 — Risk-Based versus Cost-Optimal Maintenance
 
