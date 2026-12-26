@@ -51,8 +51,16 @@ Download or clone this repository and execute:
 
 The initial model uses the Python standard library and requires no additional packages.
 
-## Preliminary Finding
+## Preliminary Findings
 
-Under the hypothetical experimental conditions, cost-optimal maintenance reduced expected total cost by 31.20% compared with risk-first maintenance under the same budget.
+Using the NASA C-MAPSS FD001 benchmark, incorporating sensor measurements reduced the logistic regression Brier score from 0.0992 to 0.0377, a reported reduction of 61.98% across 20 held-out engines.
 
-Further experiments are needed to evaluate the framework using equipment degradation data and more realistic operating conditions.
+However, improved predictive performance did not consistently translate into superior maintenance decisions. Sensor-informed cost optimization outperformed age-informed optimization in some decision scenarios but not in others.
+
+This finding highlights the importance of evaluating predictive accuracy alongside economic consequences, uncertainty, and operational constraints.
+
+The decision experiments use hypothetical cost and maintenance-effectiveness assumptions and should therefore be interpreted as preliminary computational evidence.
+
+## Technical Report
+
+[Read the Preliminary Technical Research Report](technical_report.md)
