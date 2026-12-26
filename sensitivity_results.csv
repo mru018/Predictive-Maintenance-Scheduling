@@ -1,0 +1,36 @@
+decision_cycle,eligible_engines,observed_failures,strategy,maintenance_spending,evaluated_cost_proxy
+80,20,0,Reactive,0,0
+80,20,0,Age Risk-First,2661,2661.0
+80,20,0,Sensor Risk-First,2989,2989.0
+80,20,0,Age Cost-Optimal,678,678.0
+80,20,0,Sensor Cost-Optimal,678,678.0
+100,20,0,Reactive,0,0
+100,20,0,Age Risk-First,2661,2661.0
+100,20,0,Sensor Risk-First,2982,2982.0
+100,20,0,Age Cost-Optimal,2248,2248.0
+100,20,0,Sensor Cost-Optimal,2728,2728.0
+120,20,1,Reactive,0,5089
+120,20,1,Age Risk-First,2661,7750.0
+120,20,1,Sensor Risk-First,2962,3725.3500000000004
+120,20,1,Age Cost-Optimal,2248,7337.0
+120,20,1,Sensor Cost-Optimal,2962,3725.3500000000004
+140,19,6,Reactive,0,34768
+140,19,6,Age Risk-First,2661,32634.15
+140,19,6,Sensor Risk-First,2944,29092.15
+140,19,6,Age Cost-Optimal,2248,29235.1
+140,19,6,Sensor Cost-Optimal,2814,24872.8
+160,16,6,Reactive,0,36164
+160,16,6,Age Risk-First,2661,28249.3
+160,16,6,Sensor Risk-First,2831,29639.050000000003
+160,16,6,Age Cost-Optimal,2403,25879.9
+160,16,6,Sensor Cost-Optimal,2576,27272.65
+180,11,7,Reactive,0,45839
+180,11,7,Age Risk-First,2178,36910.05
+180,11,7,Sensor Risk-First,2403,34475.399999999994
+180,11,7,Age Cost-Optimal,2175,29903.899999999998
+180,11,7,Sensor Cost-Optimal,2172,30256.2
+200,6,4,Reactive,0,22489
+200,6,4,Age Risk-First,2503,13593.5
+200,6,4,Sensor Risk-First,2822,11521.45
+200,6,4,Age Cost-Optimal,2829,13919.5
+200,6,4,Sensor Cost-Optimal,2655,10105.8
