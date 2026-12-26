@@ -14,8 +14,10 @@ I want to investigate this distinction by connecting predictive modeling with op
 
 ## 3. Predictive Modeling
 
-- Identify and analyze a suitable equipment degradation dataset.
+- Identify and analyze a suitable equipment degradation dataset. c-mapss fd001
 - Develop models for estimating failure probabilities.
+- Initial baseline evaluation: The age-based failure probability model achieved a Brier score of 0.0870, compared with 0.1331 for the constant baseline, representing a 34.6% reduction in prediction error across 20 held-out engines over a 30-cycle prediction horizon.
+- Sensor-based model evaluation: Incorporating sensor measurements alongside equipment age reduced the logistic regression Brier score from 0.0992 to 0.0377, an approximately 61.98% improvement on the same 20 held-out engines. This preliminary finding suggests that sensor information provides predictive value beyond equipment age alone.
 - Examine prediction errors, probability calibration, and uncertainty.
 - Validate performance on previously unseen equipment data.
 
@@ -24,6 +26,7 @@ I want to investigate this distinction by connecting predictive modeling with op
 - Translate estimated failure probabilities into maintenance decisions.
 - Develop deterministic and stochastic optimization models.
 - Incorporate limited maintenance budgets, workforce availability, and equipment downtime.
+- Preliminary decision experiments: Sensor-informed cost optimization reduced the evaluated cost proxy relative to reactive maintenance at decision cycles 120 and 140, while no-failure windows revealed the economic consequences of unnecessary intervention. These findings illustrate the importance of integrating predictive information with operational constraints and are conditional on hypothetical cost and maintenance-effectiveness assumptions.
 
 ## 5. Experimental Investigation
 
